@@ -9,6 +9,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Topic | Recorded problems |
 | --- | --- |
 | Arrays and Hashing | [Contains Duplicate](Arrays_and_Hashing/0217_Contains_Duplicate.py) |
+| Advanced Graphs | [Network Delay Time](Advanced_Graphs/0743_Network_Delay_Time.py) |
 | Backtracking | [Subsets](Backtracking/0078_Subsets.py) |
 | Binary Search | [Binary Search](Binary_Search/0704_Binary_Search.py) |
 | Graphs | [Number of Islands](Graphs/0200_Number_of_Islands.py) |
@@ -25,6 +26,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Problem | Topic | File |
 | --- | --- | --- |
 | 217. Contains Duplicate | Arrays and Hashing | [0217_Contains_Duplicate.py](Arrays_and_Hashing/0217_Contains_Duplicate.py) |
+| 743. Network Delay Time | Advanced Graphs | [0743_Network_Delay_Time.py](Advanced_Graphs/0743_Network_Delay_Time.py) |
 | 78. Subsets | Backtracking | [0078_Subsets.py](Backtracking/0078_Subsets.py) |
 | 704. Binary Search | Binary Search | [0704_Binary_Search.py](Binary_Search/0704_Binary_Search.py) |
 | 200. Number of Islands | Graphs | [0200_Number_of_Islands.py](Graphs/0200_Number_of_Islands.py) |
@@ -42,6 +44,7 @@ The current solutions are written in Python. From the repository root, you can r
 
 ```powershell
 python .\Arrays_and_Hashing\0217_Contains_Duplicate.py
+python .\Advanced_Graphs\0743_Network_Delay_Time.py
 python .\Backtracking\0078_Subsets.py
 python .\Binary_Search\0704_Binary_Search.py
 python .\Graphs\0200_Number_of_Islands.py
