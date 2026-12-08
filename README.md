@@ -13,6 +13,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Backtracking | [Subsets](Backtracking/0078_Subsets.py) |
 | Binary Search | [Binary Search](Binary_Search/0704_Binary_Search.py) |
 | 1-D Dynamic Programming | [Climbing Stairs](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
+| 2-D Dynamic Programming | [Unique Paths](2D_Dynamic_Programming/0062_Unique_Paths.py) |
 | Graphs | [Number of Islands](Graphs/0200_Number_of_Islands.py) |
 | Heap / Priority Queue | [Kth Largest Element in a Stream](Heap_Priority_Queue/0703_Kth_Largest_Element_in_a_Stream.py) |
 | Linked List | [Reverse Linked List](Linked_List/0206_Reverse_Linked_List.py) |
@@ -31,6 +32,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 78. Subsets | Backtracking | [0078_Subsets.py](Backtracking/0078_Subsets.py) |
 | 704. Binary Search | Binary Search | [0704_Binary_Search.py](Binary_Search/0704_Binary_Search.py) |
 | 70. Climbing Stairs | 1-D Dynamic Programming | [0070_Climbing_Stairs.py](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
+| 62. Unique Paths | 2-D Dynamic Programming | [0062_Unique_Paths.py](2D_Dynamic_Programming/0062_Unique_Paths.py) |
 | 200. Number of Islands | Graphs | [0200_Number_of_Islands.py](Graphs/0200_Number_of_Islands.py) |
 | 703. Kth Largest Element in a Stream | Heap / Priority Queue | [0703_Kth_Largest_Element_in_a_Stream.py](Heap_Priority_Queue/0703_Kth_Largest_Element_in_a_Stream.py) |
 | 206. Reverse Linked List | Linked List | [0206_Reverse_Linked_List.py](Linked_List/0206_Reverse_Linked_List.py) |
@@ -50,6 +52,7 @@ python .\Advanced_Graphs\0743_Network_Delay_Time.py
 python .\Backtracking\0078_Subsets.py
 python .\Binary_Search\0704_Binary_Search.py
 python .\1D_Dynamic_Programming\0070_Climbing_Stairs.py
+python .\2D_Dynamic_Programming\0062_Unique_Paths.py
 python .\Graphs\0200_Number_of_Islands.py
 python .\Heap_Priority_Queue\0703_Kth_Largest_Element_in_a_Stream.py
 python .\Linked_List\0206_Reverse_Linked_List.py
