@@ -15,6 +15,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 1-D Dynamic Programming | [Climbing Stairs](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
 | 2-D Dynamic Programming | [Unique Paths](2D_Dynamic_Programming/0062_Unique_Paths.py) |
 | Graphs | [Number of Islands](Graphs/0200_Number_of_Islands.py) |
+| Greedy | [Maximum Subarray](Greedy/0053_Maximum_Subarray.py) |
 | Heap / Priority Queue | [Kth Largest Element in a Stream](Heap_Priority_Queue/0703_Kth_Largest_Element_in_a_Stream.py) |
 | Linked List | [Reverse Linked List](Linked_List/0206_Reverse_Linked_List.py) |
 | Sliding Window | [Best Time to Buy and Sell Stock](Sliding_Window/0121_Best_Time_To_Buy_And_Sell_Stock.py) |
@@ -34,6 +35,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 70. Climbing Stairs | 1-D Dynamic Programming | [0070_Climbing_Stairs.py](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
 | 62. Unique Paths | 2-D Dynamic Programming | [0062_Unique_Paths.py](2D_Dynamic_Programming/0062_Unique_Paths.py) |
 | 200. Number of Islands | Graphs | [0200_Number_of_Islands.py](Graphs/0200_Number_of_Islands.py) |
+| 53. Maximum Subarray | Greedy | [0053_Maximum_Subarray.py](Greedy/0053_Maximum_Subarray.py) |
 | 703. Kth Largest Element in a Stream | Heap / Priority Queue | [0703_Kth_Largest_Element_in_a_Stream.py](Heap_Priority_Queue/0703_Kth_Largest_Element_in_a_Stream.py) |
 | 206. Reverse Linked List | Linked List | [0206_Reverse_Linked_List.py](Linked_List/0206_Reverse_Linked_List.py) |
 | 121. Best Time to Buy and Sell Stock | Sliding Window | [0121_Best_Time_To_Buy_And_Sell_Stock.py](Sliding_Window/0121_Best_Time_To_Buy_And_Sell_Stock.py) |
@@ -54,6 +56,7 @@ python .\Binary_Search\0704_Binary_Search.py
 python .\1D_Dynamic_Programming\0070_Climbing_Stairs.py
 python .\2D_Dynamic_Programming\0062_Unique_Paths.py
 python .\Graphs\0200_Number_of_Islands.py
+python .\Greedy\0053_Maximum_Subarray.py
 python .\Heap_Priority_Queue\0703_Kth_Largest_Element_in_a_Stream.py
 python .\Linked_List\0206_Reverse_Linked_List.py
 python .\Sliding_Window\0121_Best_Time_To_Buy_And_Sell_Stock.py
