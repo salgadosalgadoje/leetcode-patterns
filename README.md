@@ -11,6 +11,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Arrays and Hashing | [Contains Duplicate](Arrays_and_Hashing/0217_Contains_Duplicate.py) |
 | Advanced Graphs | [Network Delay Time](Advanced_Graphs/0743_Network_Delay_Time.py) |
 | Backtracking | [Subsets](Backtracking/0078_Subsets.py) |
+| Bit Manipulation | [Single Number](Bit_Manipulation/0136_Single_Number.py) |
 | Binary Search | [Binary Search](Binary_Search/0704_Binary_Search.py) |
 | 1-D Dynamic Programming | [Climbing Stairs](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
 | 2-D Dynamic Programming | [Unique Paths](2D_Dynamic_Programming/0062_Unique_Paths.py) |
@@ -32,6 +33,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 217. Contains Duplicate | Arrays and Hashing | [0217_Contains_Duplicate.py](Arrays_and_Hashing/0217_Contains_Duplicate.py) |
 | 743. Network Delay Time | Advanced Graphs | [0743_Network_Delay_Time.py](Advanced_Graphs/0743_Network_Delay_Time.py) |
 | 78. Subsets | Backtracking | [0078_Subsets.py](Backtracking/0078_Subsets.py) |
+| 136. Single Number | Bit Manipulation | [0136_Single_Number.py](Bit_Manipulation/0136_Single_Number.py) |
 | 704. Binary Search | Binary Search | [0704_Binary_Search.py](Binary_Search/0704_Binary_Search.py) |
 | 70. Climbing Stairs | 1-D Dynamic Programming | [0070_Climbing_Stairs.py](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
 | 62. Unique Paths | 2-D Dynamic Programming | [0062_Unique_Paths.py](2D_Dynamic_Programming/0062_Unique_Paths.py) |
@@ -54,6 +56,7 @@ The current solutions are written in Python. From the repository root, you can r
 python .\Arrays_and_Hashing\0217_Contains_Duplicate.py
 python .\Advanced_Graphs\0743_Network_Delay_Time.py
 python .\Backtracking\0078_Subsets.py
+python .\Bit_Manipulation\0136_Single_Number.py
 python .\Binary_Search\0704_Binary_Search.py
 python .\1D_Dynamic_Programming\0070_Climbing_Stairs.py
 python .\2D_Dynamic_Programming\0062_Unique_Paths.py
