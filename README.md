@@ -9,6 +9,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Topic | Recorded problems |
 | --- | --- |
 | Arrays and Hashing | [Contains Duplicate](Arrays_and_Hashing/0217_Contains_Duplicate.py) |
+| Arrays and Hashing | [Valid Anagram](Arrays_and_Hashing/0242_Valid_Anagram.py) |
 | Advanced Graphs | [Network Delay Time](Advanced_Graphs/0743_Network_Delay_Time.py) |
 | Backtracking | [Subsets](Backtracking/0078_Subsets.py) |
 | Bit Manipulation | [Single Number](Bit_Manipulation/0136_Single_Number.py) |
@@ -32,6 +33,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Problem | Topic | File |
 | --- | --- | --- |
 | 217. Contains Duplicate | Arrays and Hashing | [0217_Contains_Duplicate.py](Arrays_and_Hashing/0217_Contains_Duplicate.py) |
+| 242. Valid Anagram | Arrays and Hashing | [0242_Valid_Anagram.py](Arrays_and_Hashing/0242_Valid_Anagram.py) |
 | 743. Network Delay Time | Advanced Graphs | [0743_Network_Delay_Time.py](Advanced_Graphs/0743_Network_Delay_Time.py) |
 | 78. Subsets | Backtracking | [0078_Subsets.py](Backtracking/0078_Subsets.py) |
 | 136. Single Number | Bit Manipulation | [0136_Single_Number.py](Bit_Manipulation/0136_Single_Number.py) |
@@ -56,6 +58,7 @@ The current solutions are written in Python. From the repository root, you can r
 
 ```powershell
 python .\Arrays_and_Hashing\0217_Contains_Duplicate.py
+python .\Arrays_and_Hashing\0242_Valid_Anagram.py
 python .\Advanced_Graphs\0743_Network_Delay_Time.py
 python .\Backtracking\0078_Subsets.py
 python .\Bit_Manipulation\0136_Single_Number.py
