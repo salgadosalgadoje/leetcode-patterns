@@ -26,6 +26,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Stack | [Valid Parentheses](Stack/0020_Valid_Parentheses.py) |
 | Trees | [Invert Binary Tree](Trees/0226_Invert_Binary_Tree.py) |
 | Tries | [Implement Trie (Prefix Tree)](Tries/0208_Implement_Trie_Prefix_Tree.py) |
+| Two Pointers | [Two Sum II - Input Array Is Sorted](Two_Pointers/0167_Two_Sum_II_Input_Array_Is_Sorted.py) |
 | Two Pointers | [Valid Palindrome](Two_Pointers/0125_Valid_Palindrome.py) |
 
 ## Solved problems
@@ -50,6 +51,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 20. Valid Parentheses | Stack | [0020_Valid_Parentheses.py](Stack/0020_Valid_Parentheses.py) |
 | 226. Invert Binary Tree | Trees | [0226_Invert_Binary_Tree.py](Trees/0226_Invert_Binary_Tree.py) |
 | 208. Implement Trie (Prefix Tree) | Tries | [0208_Implement_Trie_Prefix_Tree.py](Tries/0208_Implement_Trie_Prefix_Tree.py) |
+| 167. Two Sum II - Input Array Is Sorted | Two Pointers | [0167_Two_Sum_II_Input_Array_Is_Sorted.py](Two_Pointers/0167_Two_Sum_II_Input_Array_Is_Sorted.py) |
 | 125. Valid Palindrome | Two Pointers | [0125_Valid_Palindrome.py](Two_Pointers/0125_Valid_Palindrome.py) |
 
 ## Running a solution
@@ -75,6 +77,7 @@ python .\Sliding_Window\0121_Best_Time_To_Buy_And_Sell_Stock.py
 python .\Stack\0020_Valid_Parentheses.py
 python .\Trees\0226_Invert_Binary_Tree.py
 python .\Tries\0208_Implement_Trie_Prefix_Tree.py
+python .\Two_Pointers\0167_Two_Sum_II_Input_Array_Is_Sorted.py
 python .\Two_Pointers\0125_Valid_Palindrome.py
 ```
 
