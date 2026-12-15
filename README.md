@@ -22,6 +22,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Intervals | [Insert Interval](Intervals/0057_Insert_Interval.py) |
 | Linked List | [Reverse Linked List](Linked_List/0206_Reverse_Linked_List.py) |
 | Math and Geometry | [Rotate Image](Math_and_Geometry/0048_Rotate_Image.py) |
+| Sliding Window | [Longest Substring Without Repeating Characters](Sliding_Window/0003_Longest_Substring_Without_Repeating_Characters.py) |
 | Sliding Window | [Best Time to Buy and Sell Stock](Sliding_Window/0121_Best_Time_To_Buy_And_Sell_Stock.py) |
 | Stack | [Valid Parentheses](Stack/0020_Valid_Parentheses.py) |
 | Trees | [Invert Binary Tree](Trees/0226_Invert_Binary_Tree.py) |
@@ -47,6 +48,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 57. Insert Interval | Intervals | [0057_Insert_Interval.py](Intervals/0057_Insert_Interval.py) |
 | 206. Reverse Linked List | Linked List | [0206_Reverse_Linked_List.py](Linked_List/0206_Reverse_Linked_List.py) |
 | 48. Rotate Image | Math and Geometry | [0048_Rotate_Image.py](Math_and_Geometry/0048_Rotate_Image.py) |
+| 3. Longest Substring Without Repeating Characters | Sliding Window | [0003_Longest_Substring_Without_Repeating_Characters.py](Sliding_Window/0003_Longest_Substring_Without_Repeating_Characters.py) |
 | 121. Best Time to Buy and Sell Stock | Sliding Window | [0121_Best_Time_To_Buy_And_Sell_Stock.py](Sliding_Window/0121_Best_Time_To_Buy_And_Sell_Stock.py) |
 | 20. Valid Parentheses | Stack | [0020_Valid_Parentheses.py](Stack/0020_Valid_Parentheses.py) |
 | 226. Invert Binary Tree | Trees | [0226_Invert_Binary_Tree.py](Trees/0226_Invert_Binary_Tree.py) |
@@ -73,6 +75,7 @@ python .\Heap_Priority_Queue\0703_Kth_Largest_Element_in_a_Stream.py
 python .\Intervals\0057_Insert_Interval.py
 python .\Linked_List\0206_Reverse_Linked_List.py
 python .\Math_and_Geometry\0048_Rotate_Image.py
+python .\Sliding_Window\0003_Longest_Substring_Without_Repeating_Characters.py
 python .\Sliding_Window\0121_Best_Time_To_Buy_And_Sell_Stock.py
 python .\Stack\0020_Valid_Parentheses.py
 python .\Trees\0226_Invert_Binary_Tree.py
