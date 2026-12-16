@@ -14,6 +14,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Backtracking | [Subsets](Backtracking/0078_Subsets.py) |
 | Bit Manipulation | [Single Number](Bit_Manipulation/0136_Single_Number.py) |
 | Binary Search | [Binary Search](Binary_Search/0704_Binary_Search.py) |
+| Binary Search | [Search a 2D Matrix](Binary_Search/0074_Search_a_2D_Matrix.py) |
 | 1-D Dynamic Programming | [Climbing Stairs](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
 | 2-D Dynamic Programming | [Unique Paths](2D_Dynamic_Programming/0062_Unique_Paths.py) |
 | Graphs | [Number of Islands](Graphs/0200_Number_of_Islands.py) |
@@ -40,6 +41,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 78. Subsets | Backtracking | [0078_Subsets.py](Backtracking/0078_Subsets.py) |
 | 136. Single Number | Bit Manipulation | [0136_Single_Number.py](Bit_Manipulation/0136_Single_Number.py) |
 | 704. Binary Search | Binary Search | [0704_Binary_Search.py](Binary_Search/0704_Binary_Search.py) |
+| 74. Search a 2D Matrix | Binary Search | [0074_Search_a_2D_Matrix.py](Binary_Search/0074_Search_a_2D_Matrix.py) |
 | 70. Climbing Stairs | 1-D Dynamic Programming | [0070_Climbing_Stairs.py](1D_Dynamic_Programming/0070_Climbing_Stairs.py) |
 | 62. Unique Paths | 2-D Dynamic Programming | [0062_Unique_Paths.py](2D_Dynamic_Programming/0062_Unique_Paths.py) |
 | 200. Number of Islands | Graphs | [0200_Number_of_Islands.py](Graphs/0200_Number_of_Islands.py) |
@@ -67,6 +69,7 @@ python .\Advanced_Graphs\0743_Network_Delay_Time.py
 python .\Backtracking\0078_Subsets.py
 python .\Bit_Manipulation\0136_Single_Number.py
 python .\Binary_Search\0704_Binary_Search.py
+python .\Binary_Search\0074_Search_a_2D_Matrix.py
 python .\1D_Dynamic_Programming\0070_Climbing_Stairs.py
 python .\2D_Dynamic_Programming\0062_Unique_Paths.py
 python .\Graphs\0200_Number_of_Islands.py
