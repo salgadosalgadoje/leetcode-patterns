@@ -21,6 +21,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | Greedy | [Maximum Subarray](Greedy/0053_Maximum_Subarray.py) |
 | Heap / Priority Queue | [Kth Largest Element in a Stream](Heap_Priority_Queue/0703_Kth_Largest_Element_in_a_Stream.py) |
 | Intervals | [Insert Interval](Intervals/0057_Insert_Interval.py) |
+| Linked List | [Merge Two Sorted Lists](Linked_List/0021_Merge_Two_Sorted_Lists.py) |
 | Linked List | [Reverse Linked List](Linked_List/0206_Reverse_Linked_List.py) |
 | Math and Geometry | [Rotate Image](Math_and_Geometry/0048_Rotate_Image.py) |
 | Sliding Window | [Longest Substring Without Repeating Characters](Sliding_Window/0003_Longest_Substring_Without_Repeating_Characters.py) |
@@ -48,6 +49,7 @@ Solutions are grouped by topic. More solutions will be added to the appropriate 
 | 53. Maximum Subarray | Greedy | [0053_Maximum_Subarray.py](Greedy/0053_Maximum_Subarray.py) |
 | 703. Kth Largest Element in a Stream | Heap / Priority Queue | [0703_Kth_Largest_Element_in_a_Stream.py](Heap_Priority_Queue/0703_Kth_Largest_Element_in_a_Stream.py) |
 | 57. Insert Interval | Intervals | [0057_Insert_Interval.py](Intervals/0057_Insert_Interval.py) |
+| 21. Merge Two Sorted Lists | Linked List | [0021_Merge_Two_Sorted_Lists.py](Linked_List/0021_Merge_Two_Sorted_Lists.py) |
 | 206. Reverse Linked List | Linked List | [0206_Reverse_Linked_List.py](Linked_List/0206_Reverse_Linked_List.py) |
 | 48. Rotate Image | Math and Geometry | [0048_Rotate_Image.py](Math_and_Geometry/0048_Rotate_Image.py) |
 | 3. Longest Substring Without Repeating Characters | Sliding Window | [0003_Longest_Substring_Without_Repeating_Characters.py](Sliding_Window/0003_Longest_Substring_Without_Repeating_Characters.py) |
@@ -76,6 +78,7 @@ python .\Graphs\0200_Number_of_Islands.py
 python .\Greedy\0053_Maximum_Subarray.py
 python .\Heap_Priority_Queue\0703_Kth_Largest_Element_in_a_Stream.py
 python .\Intervals\0057_Insert_Interval.py
+python .\Linked_List\0021_Merge_Two_Sorted_Lists.py
 python .\Linked_List\0206_Reverse_Linked_List.py
 python .\Math_and_Geometry\0048_Rotate_Image.py
 python .\Sliding_Window\0003_Longest_Substring_Without_Repeating_Characters.py
